@@ -2,11 +2,11 @@
   "nodes": {
     "finix": {
       "locked": {
-        "lastModified": 1793989845,
-        "narHash": "sha256-oFCIuwRceHdZMkXXYH/EL+dA1MGPYY621cnUU3onPRU=",
+        "lastModified": 1796131246,
+        "narHash": "sha256-f6tQ7lZLhrbGYR+4DF4ENPg/n3ZkbqaBHb20bDi1k1Q=",
         "owner": "filipesilva-l",
         "repo": "finix",
-        "rev": "3cddf89cb790ced1dcba0158c434319d23745396",
+        "rev": "63a5df09c5592e478594405d42a155eb9cb9400e",
         "type": "github"
       },
       "original": {

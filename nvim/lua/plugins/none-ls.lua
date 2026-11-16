@@ -14,9 +14,9 @@ return {
 				null_ls.builtins.formatting.stylua,
 				null_ls.builtins.formatting.nixfmt,
 				null_ls.builtins.formatting.csharpier.with({ filetypes = { "xml", "cs" } }),
-				-- null_ls.builtins.formatting.prettier.with({
-				-- 	filetypes = { "astro", "svelte", "typescript", "markdown" },
-				-- }),
+				null_ls.builtins.formatting.prettier.with({
+					filetypes = { "astro", "svelte", "typescript", "markdown" },
+				}),
 			},
 		})
 	end,

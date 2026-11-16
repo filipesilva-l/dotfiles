@@ -4,7 +4,13 @@
     difftastic
     mergiraf
     jj-vine
+    csview
   ];
+
+  programs.java = {
+    enable = true;
+    package = pkgs.jdk25;
+  };
 
   programs.jujutsu = {
     enable = true;
