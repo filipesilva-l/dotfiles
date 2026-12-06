@@ -26,6 +26,8 @@
       };
       git.colocate = true;
 
+      remotes.origin.auto-track-created-bookmarks = "*";
+
       merge-tools = {
         difft = {
           program = "difft";
